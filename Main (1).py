@@ -33,7 +33,7 @@ from aiogram.types import (
 # 1. BOT CONFIGURATION & CONSTANTS
 # ==============================================================================
 BOT_TOKEN = "8631859181:AAGOmf6NxFqNJjOY0ZkN0Qf9bRWVjUhzGcY"
-BOT_USERNAME = "@paysensi_bot"
+BOT_USERNAME = "@AmarhackerBot"
 ADMIN_ID = 8631859181
 ADMIN_CONTACT = "@KAKASHIyy"
 
